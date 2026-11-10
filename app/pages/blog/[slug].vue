@@ -37,7 +37,11 @@
                 <img :src="post.image" :alt="post.title">
             </div>
 
-            <div class="blog-post__content text-content" v-html="contentHtml"></div>
+            <div
+                class="blog-post__content text-content"
+                v-html="contentHtml"
+                @click="onContentClick"
+            ></div>
 
             <BlogPostCta />
 
@@ -72,7 +76,7 @@
 </template>
 
 <script setup>
-import { ensureImgAlt } from '~/utils/ensureImgAlt'
+import { ensureImgAlt, wrapContentImages } from '~/utils/ensureImgAlt'
 
 const route = useRoute()
 const { adminUrl, apiBase } = useAdminApi()
@@ -167,7 +171,62 @@ const post = row
 
 const contentHtml = computed(() => {
     if (!post?.contentHtml) return ''
-    return ensureImgAlt(post.contentHtml, post.title || 'Иллюстрация к статье Dark Nova VPN')
+    const withAlt = ensureImgAlt(post.contentHtml, post.title || 'Иллюстрация к статье Dark Nova VPN')
+    return wrapContentImages(withAlt)
+})
+
+let fancyboxReady = false
+
+async function onContentClick(event) {
+    const figure = event.target?.closest?.('.text-content__figure')
+    const clickedImage = event.target?.closest?.('img')
+    const clickedButton = event.target?.closest?.('.text-content__zoom')
+    if (!figure || (!clickedImage && !clickedButton)) return
+
+    const current = clickedImage || figure.querySelector('img')
+    const src = current?.getAttribute('src')
+    if (!current || !src) return
+
+    event.preventDefault()
+    event.stopPropagation()
+
+    const root = event.currentTarget
+    const images = [...root.querySelectorAll('.text-content__figure img')]
+    const startIndex = Math.max(0, images.indexOf(current))
+    const slides = images
+        .map((image) => ({
+            src: image.getAttribute('src') || '',
+            type: 'image',
+            caption: image.getAttribute('alt') || '',
+        }))
+        .filter((slide) => slide.src)
+
+    const [{ Fancybox }] = await Promise.all([
+        import('@fancyapps/ui'),
+        import('@fancyapps/ui/dist/fancybox/fancybox.css'),
+    ])
+    fancyboxReady = true
+    const defaults = Fancybox.getDefaults()
+    Fancybox.show(slides, {
+        startIndex,
+        mainClass: 'blog-fancybox',
+        l10n: {
+            ...defaults.l10n,
+            CLOSE: 'Закрыть',
+            NEXT: 'Дальше',
+            PREV: 'Назад',
+            MODAL: 'Закрыть просмотр можно клавишей Esc',
+            ERROR: 'Не удалось загрузить изображение',
+            ELEMENT_NOT_FOUND: 'Изображение не найдено',
+        },
+    })
+}
+
+onBeforeUnmount(() => {
+    if (!fancyboxReady) return
+    import('@fancyapps/ui').then(({ Fancybox }) => {
+        Fancybox.close(true)
+    })
 })
 
 const recommendedIds = Array.isArray(row?.recommended_ids) ? row.recommended_ids : []

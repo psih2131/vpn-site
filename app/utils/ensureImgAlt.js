@@ -39,3 +39,25 @@ export function ensureImgAlt(html, fallbackAlt = 'Иллюстрация') {
         return `<img${nextAttrs}>`
     })
 }
+
+const ZOOM_BUTTON = '<button type="button" class="text-content__zoom" aria-label="Открыть изображение"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M8 4H4v4M16 4h4v4M16 20h4v-4M8 20H4v-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>'
+
+/**
+ * Wraps content images so each one can open in a fullscreen viewer.
+ */
+export function wrapContentImages(html) {
+    if (!html || typeof html !== 'string') return html || ''
+
+    const withFigures = html.replace(/<img\b[^>]*>/gi, (img, offset, source) => {
+        const before = source.slice(0, offset)
+        const figureAt = before.lastIndexOf('text-content__figure')
+        const divCloseAt = before.lastIndexOf('</div>')
+        if (figureAt !== -1 && figureAt > divCloseAt) return img
+        return `<div class="text-content__figure">${img}${ZOOM_BUTTON}</div>`
+    })
+
+    return withFigures.replace(
+        /<p\b[^>]*>\s*(<div class="text-content__figure">[\s\S]*?<\/div>)\s*<\/p>/gi,
+        '$1',
+    )
+}
