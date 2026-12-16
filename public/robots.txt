@@ -2,5 +2,6 @@ User-agent: *
 Allow: /
 Disallow: /admin
 Disallow: /account
+Disallow: /_nuxt/
 
 Sitemap: https://darknovavpn.com/sitemap_index.xml
