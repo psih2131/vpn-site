@@ -7,18 +7,34 @@
             <rect y="16" width="24" height="8" fill="#21468B"/>
         </svg>
 
-        <!-- Germany -->
-        <svg v-else-if="code === 'de'" class="server-flag__svg" viewBox="0 0 24 24" aria-hidden="true">
-            <rect width="24" height="8" fill="#000000"/>
-            <rect y="8" width="24" height="8" fill="#DD0000"/>
-            <rect y="16" width="24" height="8" fill="#FFCE00"/>
-        </svg>
-
         <!-- Finland -->
         <svg v-else-if="code === 'fi'" class="server-flag__svg" viewBox="0 0 24 24" aria-hidden="true">
             <rect width="24" height="24" fill="#FFFFFF"/>
             <rect x="7" width="4" height="24" fill="#003580"/>
             <rect y="10" width="24" height="4" fill="#003580"/>
+        </svg>
+
+        <!-- Switzerland -->
+        <svg v-else-if="code === 'ch'" class="server-flag__svg" viewBox="0 0 24 24" aria-hidden="true">
+            <rect width="24" height="24" fill="#FF0000"/>
+            <rect x="10" y="5" width="4" height="14" fill="#FFFFFF"/>
+            <rect x="5" y="10" width="14" height="4" fill="#FFFFFF"/>
+        </svg>
+
+        <!-- United Kingdom -->
+        <svg v-else-if="code === 'gb'" class="server-flag__svg" viewBox="0 0 24 24" aria-hidden="true">
+            <rect width="24" height="24" fill="#012169"/>
+            <path d="M0 0 L24 24 M24 0 L0 24" stroke="#FFFFFF" stroke-width="4"/>
+            <path d="M0 0 L24 24 M24 0 L0 24" stroke="#C8102E" stroke-width="2"/>
+            <path d="M12 0 V24 M0 12 H24" stroke="#FFFFFF" stroke-width="6"/>
+            <path d="M12 0 V24 M0 12 H24" stroke="#C8102E" stroke-width="3"/>
+        </svg>
+
+        <!-- Romania -->
+        <svg v-else-if="code === 'ro'" class="server-flag__svg" viewBox="0 0 24 24" aria-hidden="true">
+            <rect width="8" height="24" fill="#002B7F"/>
+            <rect x="8" width="8" height="24" fill="#FCD116"/>
+            <rect x="16" width="8" height="24" fill="#CE1126"/>
         </svg>
 
         <!-- Sweden -->

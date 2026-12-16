@@ -11,27 +11,35 @@
 
             <div class="footer__col">
                 <h4 class="footer__col-title">{{ $t('footer.directions') }}</h4>
-                <nav class="footer__links">
-                    <NuxtLink :to="$localePath('/regions')" class="footer__link">{{ $t('footer.regions') }}</NuxtLink>
+                <nav class="footer__links footer__links--compact">
+                    <NuxtLink :to="$localePath('/regions')" class="footer__link">{{ $t('footer.regionsShort') }}</NuxtLink>
                     <NuxtLink :to="$localePath('/directions/china')" class="footer__link">{{ $t('footer.china') }}</NuxtLink>
+                    <NuxtLink :to="$localePath('/directions/uae')" class="footer__link">{{ $t('footer.uae') }}</NuxtLink>
+                    <NuxtLink :to="$localePath('/directions/turkey')" class="footer__link">{{ $t('footer.turkey') }}</NuxtLink>
+                    <NuxtLink :to="$localePath('/directions/egypt')" class="footer__link">{{ $t('footer.egypt') }}</NuxtLink>
+                    <NuxtLink :to="$localePath('/directions/iran')" class="footer__link">{{ $t('footer.iran') }}</NuxtLink>
+                    <NuxtLink :to="$localePath('/directions/turkmenistan')" class="footer__link">{{ $t('footer.turkmenistan') }}</NuxtLink>
+                    <NuxtLink :to="$localePath('/directions/thailand')" class="footer__link">{{ $t('footer.thailand') }}</NuxtLink>
                     <NuxtLink v-if="isRu" :to="$localePath('/blog')" class="footer__link">{{ $t('footer.blog') }}</NuxtLink>
+                </nav>
+            </div>
+
+            <div class="footer__col">
+                <h4 class="footer__col-title">{{ $t('footer.services') }}</h4>
+                <nav class="footer__links footer__links--compact">
+                    <NuxtLink :to="$localePath('/directions/youtube')" class="footer__link">{{ $t('footer.youtubeVpn') }}</NuxtLink>
+                    <NuxtLink :to="$localePath('/directions/discord')" class="footer__link">{{ $t('footer.discord') }}</NuxtLink>
+                    <NuxtLink :to="$localePath('/directions/instagram')" class="footer__link">{{ $t('footer.instagram') }}</NuxtLink>
+                    <NuxtLink :to="$localePath('/directions/smart-tv')" class="footer__link">{{ $t('footer.smartTv') }}</NuxtLink>
+                    <NuxtLink :to="$localePath('/directions/steam-deck')" class="footer__link">{{ $t('footer.steamDeck') }}</NuxtLink>
                 </nav>
             </div>
 
             <div class="footer__col">
                 <h4 class="footer__col-title">{{ $t('footer.contacts') }}</h4>
                 <nav class="footer__links">
-                    <!-- <NuxtLink to="/docs/license" class="footer__link">Лицензионное соглашение</NuxtLink>
-                    <NuxtLink to="/docs/privacy" class="footer__link">Политика конфиденциальности</NuxtLink>
-                    <NuxtLink to="/docs/cookies" class="footer__link">Информация о Cookies</NuxtLink> -->
                     <NuxtLink :to="$localePath('/docs/refund')" class="footer__link">{{ $t('footer.refund') }}</NuxtLink>
                     <NuxtLink :to="$localePath('/docs/no-logs')" class="footer__link">{{ $t('footer.noLogs') }}</NuxtLink>
-                </nav>
-            </div>
-
-            <div class="footer__col">
-                <h4 class="footer__col-title">{{ $t('footer.account') }}</h4>
-                <nav class="footer__links">
                     <a :href="telegramBotLink" target="_blank" rel="noopener noreferrer" class="footer__link">{{ $t('footer.telegramBot') }}</a>
                     <a href="https://t.me/darkNovaVpn_support" target="_blank" rel="noopener noreferrer" class="footer__link">{{ $t('footer.support') }}</a>
                     <a href="https://t.me/darkNovaVpn_support" target="_blank" rel="noopener noreferrer" class="footer__link">{{ $t('footer.partnership') }}</a>

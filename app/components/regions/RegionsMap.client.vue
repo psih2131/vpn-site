@@ -51,12 +51,14 @@ setWorkerUrl(maplibreWorkerUrl)
 const { t } = useI18n()
 
 const serverPoints = [
-    { id: 'fi', flag: 'fi', city: 'helsinki', country: 'finland', lng: 24.9384, lat: 60.1699 },
     { id: 'nl', flag: 'nl', city: 'amsterdam', country: 'netherlands', lng: 4.9041, lat: 52.3676 },
-    { id: 'de', flag: 'de', city: 'berlin', country: 'germany', lng: 10.4515, lat: 51.1657 },
     { id: 'cz', flag: 'cz', city: 'prague', country: 'czechia', lng: 14.4378, lat: 50.0755 },
-    { id: 'ru', flag: 'ru', city: 'moscow', country: 'russia', lng: 37.6173, lat: 55.7558 },
+    { id: 'fi', flag: 'fi', city: 'helsinki', country: 'finland', lng: 24.9384, lat: 60.1699 },
+    { id: 'ch', flag: 'ch', city: 'zurich', country: 'switzerland', lng: 8.5417, lat: 47.3769 },
+    { id: 'gb', flag: 'gb', city: 'london', country: 'uk', lng: -0.1276, lat: 51.5074 },
+    { id: 'ro', flag: 'ro', city: 'bucharest', country: 'romania', lng: 26.1025, lat: 44.4268 },
     { id: 'us', flag: 'us', city: 'newYork', country: 'usa', lng: -74.006, lat: 40.7128 },
+    { id: 'ru', flag: 'ru', city: 'moscow', country: 'russia', lng: 37.6173, lat: 55.7558 },
 ]
 
 const regionViews = [

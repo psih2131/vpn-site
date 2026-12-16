@@ -2,7 +2,7 @@
 
 > Dark Nova VPN — быстрый VPN через Telegram-бот и веб сайт. Подписка-ключ для клиентов Happ и INCY, протоколы VLESS Reality и Hysteria2, пробный период 3 дня, от 130₽/мес, до 5 устройств.
 
-Dark Nova выдаёт ссылку-подписку в Telegram а также у себя на сайте. Её вставляют в Happ или INCY — серверы появляются в списке автоматически. Сайт: продукт, карта регионов, направления (Китай) и блог с инструкциями.
+Dark Nova выдаёт ссылку-подписку в Telegram а также у себя на сайте. Её вставляют в Happ или INCY — серверы появляются в списке автоматически. Сайт: продукт, карта регионов, направления (страны + YouTube, Discord, Instagram, Smart TV, Steam Deck) и блог с инструкциями.
 
 Подключение: https://t.me/dark_nova_vpn_bot  
 Поддержка: https://t.me/darkNovaVpn_support  
@@ -13,6 +13,17 @@ Dark Nova выдаёт ссылку-подписку в Telegram а также �
 - [Главная](https://darknovavpn.com/): Оффер, тарифы, список серверов, как подключить
 - [Регионы и карта серверов](https://darknovavpn.com/regions): Страны и локации VPN-серверов
 - [VPN для Китая](https://darknovavpn.com/directions/china): Направление и сценарии для Китая
+- [VPN для ОАЭ](https://darknovavpn.com/directions/uae): Направление и сценарии для ОАЭ
+- [VPN для Турции](https://darknovavpn.com/directions/turkey): Направление и сценарии для Турции
+- [VPN для Египта](https://darknovavpn.com/directions/egypt): Направление и сценарии для Египта
+- [VPN для Ирана](https://darknovavpn.com/directions/iran): Направление и сценарии для Ирана
+- [VPN для Туркменистана](https://darknovavpn.com/directions/turkmenistan): Направление и сценарии для Туркменистана
+- [VPN для Таиланда](https://darknovavpn.com/directions/thailand): Направление и сценарии для Таиланда
+- [VPN для YouTube](https://darknovavpn.com/directions/youtube): Стабильный YouTube и сервер без рекламы
+- [VPN для Discord](https://darknovavpn.com/directions/discord): Голос, чат и стримы без обрывов
+- [VPN для Instagram](https://darknovavpn.com/directions/instagram): Лента, Reels и Direct без сбоев
+- [VPN для Smart TV](https://darknovavpn.com/directions/smart-tv): Happ на Android TV, Samsung, LG, Sony
+- [VPN для Steam Deck](https://darknovavpn.com/directions/steam-deck): Ключ VLESS/Hysteria2 для Gaming Mode
 - [Блог](https://darknovavpn.com/blog): Статьи про VPN, Happ, INCY, ключи и настройку
 - [Как подключить vpn на андроид](https://darknovavpn.com/blog/kak-podklyuchit-vpn-na-android-poshagovaya-instruktsiya): Пошаговая инструкция для Android
 - [Как скачать впн на смарт тв самсунг, lg, sony](https://darknovavpn.com/blog/kak-skachat-vpn-na-smart-tv-samsung-lg-sony): VPN на Smart TV и Android TV
