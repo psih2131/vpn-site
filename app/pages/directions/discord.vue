@@ -62,6 +62,16 @@
                                     />
                                     <span class="hero__trust-name">INCY</span>
                                 </span>
+                                <span class="hero__trust-plus">+</span>
+                                <span class="hero__trust-item">
+                                    <img
+                                        :src="logoKaring"
+                                        alt="Клиент Karing для VPN ключа Dark Nova"
+                                        title="Клиент Karing для VPN ключа Dark Nova"
+                                        class="hero__trust-logo"
+                                    />
+                                    <span class="hero__trust-name">Karing</span>
+                                </span>
                             </div>
                         </div>
                     </div>
@@ -387,6 +397,7 @@ import { Vue3SlideUpDown } from 'vue3-slide-up-down'
 import heroSchematic from '~/assets/images/hero-schematic.png'
 import logoHapp from '~/assets/images/logo/happ.webp'
 import logoIncy from '~/assets/images/logo/incy.png'
+import logoKaring from '~/assets/images/logo/karing.jpg'
 import devicesAltPhone from '~/assets/images/devices-alt-phone.png'
 import featureSecurity from '~/assets/images/feature-security.png'
 import featureApps from '~/assets/images/feature-apps.png'

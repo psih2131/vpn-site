@@ -20,6 +20,12 @@
                     <NuxtLink :to="$localePath('/directions/iran')" class="footer__link">{{ $t('footer.iran') }}</NuxtLink>
                     <NuxtLink :to="$localePath('/directions/turkmenistan')" class="footer__link">{{ $t('footer.turkmenistan') }}</NuxtLink>
                     <NuxtLink :to="$localePath('/directions/thailand')" class="footer__link">{{ $t('footer.thailand') }}</NuxtLink>
+                    <NuxtLink :to="$localePath('/directions/indonesia')" class="footer__link">{{ $t('footer.indonesia') }}</NuxtLink>
+                    <NuxtLink :to="$localePath('/directions/vietnam')" class="footer__link">{{ $t('footer.vietnam') }}</NuxtLink>
+                    <NuxtLink :to="$localePath('/directions/qatar')" class="footer__link">{{ $t('footer.qatar') }}</NuxtLink>
+                    <NuxtLink :to="$localePath('/directions/saudi-arabia')" class="footer__link">{{ $t('footer.saudiArabia') }}</NuxtLink>
+                    <NuxtLink :to="$localePath('/directions/oman')" class="footer__link">{{ $t('footer.oman') }}</NuxtLink>
+                    <NuxtLink :to="$localePath('/directions/cuba')" class="footer__link">{{ $t('footer.cuba') }}</NuxtLink>
                     <NuxtLink v-if="isRu" :to="$localePath('/blog')" class="footer__link">{{ $t('footer.blog') }}</NuxtLink>
                 </nav>
             </div>

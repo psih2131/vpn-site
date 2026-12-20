@@ -57,7 +57,7 @@
 
 .hero__title {
 	font-family: $titleFont;
-	font-size: 58px;
+	font-size: 55px;
 	font-weight: 500;
 	line-height: 1.08;
 	letter-spacing: -0.03em;
@@ -154,14 +154,14 @@
 	gap: 10px;
 	padding: 12px 20px 12px 20px;
 	border-radius: $radius-pill;
-	background-color: rgba(255, 255, 255, 0.04);
+	background-color: rgba(0, 0, 0, 0.7);
 	border: 1px solid $color-border-light;
 	transition: transform 0.25s ease, border-color 0.25s ease, background-color 0.25s ease;
 }
 
 .hero__trust-item:hover {
 	transform: translateY(-2px);
-	background-color: rgba(255, 255, 255, 0.08);
+	background-color: rgba(0, 0, 0, 0.82);
 	border-color: rgba(255, 255, 255, 0.22);
 }
 

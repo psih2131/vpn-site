@@ -21,6 +21,12 @@
     "iran": "Iran",
     "turkmenistan": "Turkmenistan",
     "thailand": "Thailand",
+    "indonesia": "Indonesia",
+    "vietnam": "Vietnam",
+    "qatar": "Qatar",
+    "saudiArabia": "Saudi Arabia",
+    "oman": "Oman",
+    "cuba": "Cuba",
     "youtubeVpn": "YouTube",
     "discord": "Discord",
     "instagram": "Instagram",
@@ -48,7 +54,12 @@
     "ro": "Romania",
     "us": "United States",
     "ru": "Russia",
-    "youtube": "YouTube without ads"
+    "youtube": "YouTube without ads",
+    "cascadeCh": "RU → Switzerland",
+    "cascadeFi": "RU → Finland",
+    "cascadeGb": "RU → United Kingdom",
+    "cascadeNl": "RU → Netherlands",
+    "cascadeMeta": "Cascade | VLESS | Reality"
   },
   "pricing": {
     "button": "Try for free",
@@ -86,7 +97,7 @@
     "devices": "5 devices per subscription",
     "support": "Priority support",
     "service": "Priority service",
-    "servers10": "12 servers",
+    "servers10": "16 servers",
     "allServers": "All servers",
     "whitelist": "Whitelist bypass"
   },
@@ -123,7 +134,8 @@
       "trust": "Works with",
       "schematicAlt": "How to connect a Dark Nova VPN key in Happ and INCY",
       "happAlt": "Happ client for a Dark Nova VPN key",
-      "incyAlt": "INCY client for a Dark Nova VPN key"
+      "incyAlt": "INCY client for a Dark Nova VPN key",
+      "karingAlt": "Karing client for a Dark Nova VPN key"
     },
     "features": {
       "title": "Why people trust our VPN",
@@ -131,10 +143,10 @@
       "logsLine2": "your activity.",
       "logsText": "No browsing history and no data shared with third parties. Your provider sees only encrypted traffic, not the sites you visit.",
       "logsAlt": "No-logs data protection — Dark Nova VPN",
-      "serversLine1": "12 VPN servers",
+      "serversLine1": "16 VPN servers",
       "serversLine2": "around the world.",
-      "serversText": "12 servers in different countries, including Hysteria for the Netherlands, Czechia and Finland, plus YouTube without ads.",
-      "serversAlt": "12 Dark Nova VPN servers around the world",
+      "serversText": "16 servers in different countries, including Hysteria for the Netherlands, Czechia and Finland, YouTube without ads, and RU cascade nodes.",
+      "serversAlt": "16 Dark Nova VPN servers around the world",
       "speedLine1": "Low ping",
       "speedLine2": "and stable speed.",
       "speedText": "Servers close to users: comfortable ping for streaming, online games, and fast downloads without drops.",
@@ -204,7 +216,7 @@
       "p2": "If you are looking for a Happ VPN key or an INCY VPN key, the path is simple: open the Dark Nova bot, get 3 days of trial access, and add the link in the app. Then pick a server and connect in one tap — no manual protocol setup and no card on file to start.",
       "sub1": "Why a Dark Nova key is convenient for Happ and INCY",
       "p3": "One VPN key works on several devices after you pay for a subscription — up to 5 connections at once. Happ fits Android, Windows, macOS, Linux, and Android TV, and INCY installs from the Russian App Store without changing your region. The subscription format is the same: paste the link and use it.",
-      "p4": "The service runs 12 VPN servers in Europe and other locations, with VLESS Reality and Hysteria2, low ping, and stable speed. We don't write visit logs: your provider sees encrypted traffic, not your browsing history.",
+      "p4": "The service runs 16 VPN servers in Europe and other locations, with VLESS Reality and Hysteria2, low ping, and stable speed. We don't write visit logs: your provider sees encrypted traffic, not your browsing history.",
       "sub2": "How to get a VPN key free for 3 days",
       "p5": "The trial lets you check the Happ and INCY key without paying. After the test you can subscribe from $2/month right in Telegram. If the service isn't right for you, there is a refund within 14 days through support {'@'}darkNovaVpn_support.",
       "p6": "Dark Nova VPN is a fast way to get a VPN key for Happ and INCY without complicated setup: delivery in the bot, clear plans, and a stable connection for phone, PC, and TV."
@@ -227,7 +239,7 @@
     "accent": "region map",
     "subtitle": "The Netherlands, Czechia, Finland, Switzerland, the United Kingdom, Romania, the United States, and Russia — pick a location and connect in a minute.",
     "countries": "8 COUNTRIES",
-    "locations": "12 LOCATIONS",
+    "locations": "16 LOCATIONS",
     "uptime": "99.9% UPTIME",
     "loading": "Loading the map…",
     "map": {

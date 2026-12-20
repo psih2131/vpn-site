@@ -14,5 +14,9 @@ export function useVpnServers() {
         { flag: 'us', name: t('servers.us'), city: 'VLESS | TCP | Reality' },
         { flag: 'ru', name: t('servers.ru'), city: 'VLESS | TCP | Reality' },
         { flag: 'globe', name: t('servers.youtube'), city: 'VLESS | xhttp | TLS', badge: 'No Ads', badgeType: 'noads' },
+        { flag: 'ch', name: t('servers.cascadeCh'), city: t('servers.cascadeMeta'), badge: 'Cascade', badgeType: 'fast' },
+        { flag: 'fi', name: t('servers.cascadeFi'), city: t('servers.cascadeMeta'), badge: 'Cascade', badgeType: 'fast' },
+        { flag: 'gb', name: t('servers.cascadeGb'), city: t('servers.cascadeMeta'), badge: 'Cascade', badgeType: 'fast' },
+        { flag: 'nl', name: t('servers.cascadeNl'), city: t('servers.cascadeMeta'), badge: 'Cascade', badgeType: 'fast' },
     ])
 }

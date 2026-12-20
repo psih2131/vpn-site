@@ -36,6 +36,36 @@ export default defineSitemapEventHandler(() => {
             priority: 0.8,
         },
         {
+            loc: '/directions/indonesia',
+            changefreq: 'weekly',
+            priority: 0.8,
+        },
+        {
+            loc: '/directions/qatar',
+            changefreq: 'weekly',
+            priority: 0.8,
+        },
+        {
+            loc: '/directions/saudi-arabia',
+            changefreq: 'weekly',
+            priority: 0.8,
+        },
+        {
+            loc: '/directions/oman',
+            changefreq: 'weekly',
+            priority: 0.8,
+        },
+        {
+            loc: '/directions/vietnam',
+            changefreq: 'weekly',
+            priority: 0.8,
+        },
+        {
+            loc: '/directions/cuba',
+            changefreq: 'weekly',
+            priority: 0.8,
+        },
+        {
             loc: '/directions/youtube',
             changefreq: 'weekly',
             priority: 0.8,
