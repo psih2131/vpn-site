@@ -43,6 +43,7 @@ Dark Nova выдаёт ссылку-подписку в Telegram а также �
 - [Почему ChatGPT не работает с VPN](https://darknovavpn.com/blog/pochemu-chatgpt-ne-rabotaet-s-vpn-chto-proverit): Что проверить, если ChatGPT пишет «недоступен в вашем регионе» при включённом VPN
 - [Как скачать и настроить INCY на Windows](https://darknovavpn.com/blog/kak-skachat-i-nastroit-vpn-incy-na-pk-na-windows): Где скачать INCY на ПК, какой файл ставить и как добавить ссылку-подписку
 - [Как настроить VPN на Steam Deck](https://darknovavpn.com/blog/kak-nastroit-vpn-na-steam-deck): Hiddify AppImage, подписка VLESS, TUN и запуск из игрового режима
+- [Как скачать и настроить v2rayN на Windows](https://darknovavpn.com/blog/kak-skachat-i-nastroit-v2rayn-na-windows): Где скачать v2rayN на ПК, какой файл брать и как добавить ссылку-подписку
 
 ## Optional
 
