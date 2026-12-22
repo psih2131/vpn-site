@@ -26,6 +26,9 @@
                     <NuxtLink :to="$localePath('/directions/saudi-arabia')" class="footer__link">{{ $t('footer.saudiArabia') }}</NuxtLink>
                     <NuxtLink :to="$localePath('/directions/oman')" class="footer__link">{{ $t('footer.oman') }}</NuxtLink>
                     <NuxtLink :to="$localePath('/directions/cuba')" class="footer__link">{{ $t('footer.cuba') }}</NuxtLink>
+                    <NuxtLink :to="$localePath('/directions/venezuela')" class="footer__link">{{ $t('footer.venezuela') }}</NuxtLink>
+                    <NuxtLink :to="$localePath('/directions/pakistan')" class="footer__link">{{ $t('footer.pakistan') }}</NuxtLink>
+                    <NuxtLink :to="$localePath('/directions/myanmar')" class="footer__link">{{ $t('footer.myanmar') }}</NuxtLink>
                     <NuxtLink v-if="isRu" :to="$localePath('/blog')" class="footer__link">{{ $t('footer.blog') }}</NuxtLink>
                 </nav>
             </div>

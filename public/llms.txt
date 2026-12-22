@@ -2,7 +2,7 @@
 
 > Dark Nova VPN — быстрый VPN через Telegram-бот и веб сайт. Подписка-ключ для клиентов Happ и INCY, протоколы VLESS Reality и Hysteria2, пробный период 3 дня, от 130₽/мес, до 5 устройств.
 
-Dark Nova выдаёт ссылку-подписку в Telegram а также у себя на сайте. Её вставляют в Happ или INCY — серверы появляются в списке автоматически. Сайт: продукт, карта регионов, направления (страны, включая Индонезию, Катар, Саудовскую Аравию, Оман, Вьетнам и Кубу + YouTube, Discord, Instagram, Smart TV, Steam Deck) и блог с инструкциями.
+Dark Nova выдаёт ссылку-подписку в Telegram а также у себя на сайте. Её вставляют в Happ или INCY — серверы появляются в списке автоматически. Сайт: продукт, карта регионов, направления (страны, включая Индонезию, Катар, Саудовскую Аравию, Оман, Вьетнам, Кубу, Венесуэлу, Пакистан и Мьянму + YouTube, Discord, Instagram, Smart TV, Steam Deck) и блог с инструкциями.
 
 Подключение: https://t.me/dark_nova_vpn_bot  
 Поддержка: https://t.me/darkNovaVpn_support  
@@ -25,6 +25,9 @@ Dark Nova выдаёт ссылку-подписку в Telegram а также �
 - [VPN для Омана](https://darknovavpn.com/directions/oman): Маскат и ограничения интернет-звонков
 - [VPN для Вьетнама](https://darknovavpn.com/directions/vietnam): Нячанг, Хошимин, Telegram и зарубежные узлы
 - [VPN для Кубы](https://darknovavpn.com/directions/cuba): Гавана, Варадеро, цензура и гео-блоки
+- [VPN для Венесуэлы](https://darknovavpn.com/directions/venezuela): Каракас, новостные сайты и блокировки VPN
+- [VPN для Пакистана](https://darknovavpn.com/directions/pakistan): Карачи, Лахор, Telegram и Signal
+- [VPN для Мьянмы](https://darknovavpn.com/directions/myanmar): Янгон, Бирма, Facebook и WhatsApp
 - [VPN для YouTube](https://darknovavpn.com/directions/youtube): Стабильный YouTube и сервер без рекламы
 - [VPN для Discord](https://darknovavpn.com/directions/discord): Голос, чат и стримы без обрывов
 - [VPN для Instagram](https://darknovavpn.com/directions/instagram): Лента, Reels и Direct без сбоев
