@@ -1,6 +1,7 @@
 {
   "header": {
     "tryFree": "Try for free",
+    "knowledge": "Knowledge base",
     "pricing": "Pricing",
     "regions": "Available regions",
     "blog": "Blog",
@@ -35,6 +36,7 @@
     "instagram": "Instagram",
     "smartTv": "Smart TV",
     "steamDeck": "Steam Deck",
+    "knowledge": "Knowledge base",
     "blog": "Blog",
     "contacts": "Contacts",
     "refund": "Refunds",

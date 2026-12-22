@@ -1,0 +1,276 @@
+.kb-page {
+	padding: 48px 0 100px;
+}
+
+.kb-page__inner {
+	max-width: 1120px;
+	margin: 0 auto;
+	padding: 0 24px;
+}
+
+.kb-breadcrumbs {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px;
+	margin-bottom: 28px;
+	font-size: 13px;
+	color: $color-text-muted;
+}
+
+.kb-breadcrumbs__link {
+	color: $color-text-muted;
+	transition: color 0.2s ease;
+
+	&:hover {
+		color: $color-green;
+	}
+}
+
+.kb-breadcrumbs__sep {
+	opacity: 0.6;
+}
+
+.kb-breadcrumbs__current {
+	color: $color-text;
+}
+
+.kb-hero {
+	max-width: 720px;
+	margin-bottom: 40px;
+}
+
+.kb-hero__eyebrow {
+	display: inline-flex;
+	margin-bottom: 16px;
+	padding: 6px 12px;
+	border-radius: $radius-pill;
+	border: 1px solid rgba(0, 217, 129, 0.35);
+	background: rgba(0, 217, 129, 0.08);
+	color: $color-green;
+	font-size: 12px;
+	font-weight: 600;
+	letter-spacing: 0.04em;
+	text-transform: uppercase;
+}
+
+.kb-hero__title {
+	font-family: $titleFont;
+	font-size: 48px;
+	font-weight: 700;
+	line-height: 1.15;
+	color: $color-text;
+	margin-bottom: 16px;
+}
+
+.kb-hero__lead {
+	font-size: 18px;
+	line-height: 1.6;
+	color: $color-text-muted;
+}
+
+.kb-grid {
+	display: grid;
+	grid-template-columns: repeat(2, 1fr);
+	gap: 16px;
+	margin-bottom: 72px;
+}
+
+.kb-card {
+	display: flex;
+	flex-direction: column;
+	min-height: 240px;
+	padding: 24px;
+	border-radius: $radius-md;
+	border: 1px solid $color-border;
+	background:
+		linear-gradient(180deg, rgba(255, 255, 255, 0.03) 0%, rgba(255, 255, 255, 0) 42%),
+		$color-bg-card;
+	transition: border-color 0.2s ease, transform 0.2s ease, background-color 0.2s ease;
+}
+
+.kb-card:hover {
+	transform: translateY(-2px);
+	border-color: rgba(0, 217, 129, 0.35);
+}
+
+.kb-card__index {
+	margin-bottom: 18px;
+	color: $color-green;
+	font-size: 13px;
+	font-weight: 700;
+	letter-spacing: 0.08em;
+}
+
+.kb-card__label {
+	align-self: flex-start;
+	margin-bottom: 12px;
+	padding: 4px 10px;
+	border-radius: $radius-pill;
+	background: rgba(255, 255, 255, 0.06);
+	color: $color-text-muted;
+	font-size: 12px;
+	font-weight: 600;
+}
+
+.kb-card__title {
+	font-family: $titleFont;
+	font-size: 24px;
+	font-weight: 700;
+	line-height: 1.25;
+	color: $color-text;
+	margin-bottom: 10px;
+}
+
+.kb-card__excerpt {
+	flex: 1;
+	font-size: 15px;
+	line-height: 1.55;
+	color: $color-text-muted;
+}
+
+.kb-card__more {
+	margin-top: 18px;
+	color: $color-green;
+	font-size: 14px;
+	font-weight: 600;
+}
+
+.kb-faq {
+	margin-bottom: 64px;
+}
+
+.kb-faq__title {
+	font-family: $titleFont;
+	font-size: 28px;
+	font-weight: 700;
+	color: $color-text;
+	margin-bottom: 20px;
+}
+
+.kb-faq__list {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+}
+
+.kb-faq__item {
+	border-radius: 18px;
+	border: 1px solid $color-border;
+	background: $color-bg-card;
+	overflow: hidden;
+}
+
+.kb-faq__item--open {
+	border-color: rgba(0, 217, 129, 0.28);
+	background: $color-bg-card-inner;
+}
+
+.kb-faq__question {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 16px;
+	width: 100%;
+	padding: 18px 20px;
+	background: transparent;
+	color: $color-text;
+	font-family: $textFont;
+	font-size: 16px;
+	font-weight: 500;
+	text-align: left;
+	cursor: pointer;
+}
+
+.kb-faq__toggle {
+	width: 28px;
+	height: 28px;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	flex-shrink: 0;
+	border-radius: 50%;
+	border: 1px solid $color-border-light;
+	color: $color-text-muted;
+	transition: transform 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+}
+
+.kb-faq__item--open .kb-faq__toggle {
+	transform: rotate(45deg);
+	color: $color-green;
+	border-color: rgba(0, 217, 129, 0.4);
+}
+
+.kb-faq__answer {
+	padding: 0 20px 18px;
+	font-size: 15px;
+	line-height: 1.6;
+	color: $color-text-muted;
+}
+
+.kb-seo {
+	padding: 28px;
+	border-radius: $radius-md;
+	border: 1px solid $color-border;
+	background: $color-bg-card;
+}
+
+.kb-seo__title {
+	font-family: $titleFont;
+	font-size: 26px;
+	font-weight: 700;
+	color: $color-text;
+	margin-bottom: 16px;
+}
+
+.kb-seo__content {
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+	font-size: 16px;
+	line-height: 1.65;
+	color: $color-text-muted;
+}
+
+@media only screen and (max-width: 1300px) {
+	.kb-page {
+		padding: 113px 0 80px;
+	}
+
+	.kb-page__inner {
+		width: 350px;
+		padding: 0;
+	}
+
+	.kb-hero__title {
+		font-size: 32px;
+	}
+
+	.kb-hero__lead {
+		font-size: 15px;
+	}
+
+	.kb-grid {
+		grid-template-columns: 1fr;
+		margin-bottom: 48px;
+	}
+
+	.kb-card {
+		min-height: 0;
+		padding: 20px;
+		border-radius: 18px;
+	}
+
+	.kb-card__title {
+		font-size: 20px;
+	}
+
+	.kb-faq__title,
+	.kb-seo__title {
+		font-size: 22px;
+	}
+
+	.kb-seo {
+		padding: 20px;
+	}
+}

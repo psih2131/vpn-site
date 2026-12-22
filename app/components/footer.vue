@@ -41,6 +41,7 @@
                     <NuxtLink :to="$localePath('/directions/instagram')" class="footer__link">{{ $t('footer.instagram') }}</NuxtLink>
                     <NuxtLink :to="$localePath('/directions/smart-tv')" class="footer__link">{{ $t('footer.smartTv') }}</NuxtLink>
                     <NuxtLink :to="$localePath('/directions/steam-deck')" class="footer__link">{{ $t('footer.steamDeck') }}</NuxtLink>
+                    <NuxtLink :to="$localePath('/baza-znaniy')" class="footer__link">{{ $t('footer.knowledge') }}</NuxtLink>
                 </nav>
             </div>
 

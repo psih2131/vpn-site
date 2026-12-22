@@ -7,13 +7,10 @@
             </NuxtLink>
 
             <nav class="header__nav">
-                <div class="header__nav-item">
-                    <span class="header__nav-badge">Free</span>
-                    <a :href="`${$localePath('/')}#hero`" class="header__nav-link">{{ $t('header.tryFree') }}</a>
-                </div>
                 <a :href="`${$localePath('/')}#pricing`" class="header__nav-link">{{ $t('header.pricing') }}</a>
                 <NuxtLink :to="$localePath('/regions')" class="header__nav-link">{{ $t('header.regions') }}</NuxtLink>
                 <NuxtLink v-if="isRu" :to="$localePath('/blog')" class="header__nav-link">{{ $t('header.blog') }}</NuxtLink>
+                <NuxtLink :to="$localePath('/baza-znaniy')" class="header__nav-link">{{ $t('header.knowledge') }}</NuxtLink>
                 <a href="https://t.me/darkNovaVpn_support" target="_blank" rel="noopener noreferrer" class="header__nav-link">{{ $t('header.support') }}</a>
             </nav>
 
@@ -56,10 +53,6 @@
 
         <div class="header__mobile" :class="{ 'is-open': menuOpen }">
             <nav class="header__mobile-nav">
-                <a :href="`${$localePath('/')}#hero`" class="header__mobile-link" @click="closeMenu">
-                    <span class="header__mobile-badge">Free</span>
-                    {{ $t('header.tryFree') }}
-                </a>
                 <a :href="`${$localePath('/')}#pricing`" class="header__mobile-link" @click="closeMenu">
                     {{ $t('header.pricing') }}
                 </a>
@@ -68,6 +61,9 @@
                 </NuxtLink>
                 <NuxtLink v-if="isRu" :to="$localePath('/blog')" class="header__mobile-link" @click="closeMenu">
                     {{ $t('header.blog') }}
+                </NuxtLink>
+                <NuxtLink :to="$localePath('/baza-znaniy')" class="header__mobile-link" @click="closeMenu">
+                    {{ $t('header.knowledge') }}
                 </NuxtLink>
                 <a
                     href="https://t.me/darkNovaVpn_support"

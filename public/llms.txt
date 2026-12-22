@@ -2,7 +2,7 @@
 
 > Dark Nova VPN — быстрый VPN через Telegram-бот и веб сайт. Подписка-ключ для клиентов Happ и INCY, протоколы VLESS Reality и Hysteria2, пробный период 3 дня, от 130₽/мес, до 5 устройств.
 
-Dark Nova выдаёт ссылку-подписку в Telegram а также у себя на сайте. Её вставляют в Happ или INCY — серверы появляются в списке автоматически. Сайт: продукт, карта регионов, направления (страны, включая Индонезию, Катар, Саудовскую Аравию, Оман, Вьетнам, Кубу, Венесуэлу, Пакистан и Мьянму + YouTube, Discord, Instagram, Smart TV, Steam Deck) и блог с инструкциями.
+Dark Nova выдаёт ссылку-подписку в Telegram а также у себя на сайте. Её вставляют в Happ или INCY — серверы появляются в списке автоматически. Сайт: продукт, карта регионов, направления (страны, включая Индонезию, Катар, Саудовскую Аравию, Оман, Вьетнам, Кубу, Венесуэлу, Пакистан и Мьянму + YouTube, Discord, Instagram, Smart TV, Steam Deck), база знаний с терминами VPN и блог с инструкциями.
 
 Подключение: https://t.me/dark_nova_vpn_bot  
 Поддержка: https://t.me/darkNovaVpn_support  
@@ -12,6 +12,13 @@ Dark Nova выдаёт ссылку-подписку в Telegram а также �
 
 - [Главная](https://darknovavpn.com/): Оффер, тарифы, список серверов, как подключить
 - [Регионы и карта серверов](https://darknovavpn.com/regions): Страны и локации VPN-серверов
+- [База знаний](https://darknovavpn.com/baza-znaniy): Словарь терминов: VLESS, Reality, Hysteria2, клиент, маршрутизация, каскад
+- [Что такое VLESS](https://darknovavpn.com/baza-znaniy/vless): Транспортный протокол Xray без собственного шифрования
+- [Reality](https://darknovavpn.com/baza-znaniy/reality): Маскировка VPN-соединения под обычный HTTPS
+- [Hysteria2](https://darknovavpn.com/baza-znaniy/hysteria2): Протокол поверх QUIC и UDP
+- [VPN-клиент](https://darknovavpn.com/baza-znaniy/vpn-klient): Приложение, которое подключается по ключу-подписке
+- [Раздельная маршрутизация](https://darknovavpn.com/baza-znaniy/razdelnaya-marshrutizaciya): Какой трафик идёт через VPN, а какой напрямую
+- [Каскадный VPN](https://darknovavpn.com/baza-znaniy/kaskadnyy-vpn): Схема из двух узлов: входной и выходной сервер
 - [VPN для Китая](https://darknovavpn.com/directions/china): Направление и сценарии для Китая
 - [VPN для ОАЭ](https://darknovavpn.com/directions/uae): Направление и сценарии для ОАЭ
 - [VPN для Турции](https://darknovavpn.com/directions/turkey): Направление и сценарии для Турции

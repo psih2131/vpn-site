@@ -1,6 +1,7 @@
 {
   "header": {
     "tryFree": "Попробовать бесплатно",
+    "knowledge": "База знаний",
     "pricing": "Тарифный план",
     "regions": "Доступные регионы",
     "blog": "Блог",
@@ -35,6 +36,7 @@
     "instagram": "Instagram",
     "smartTv": "Smart TV",
     "steamDeck": "Steam Deck",
+    "knowledge": "База знаний",
     "blog": "Блог",
     "contacts": "Контакты",
     "refund": "Возвраты",

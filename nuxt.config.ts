@@ -88,6 +88,11 @@ export default defineNuxtConfig({
           '/api/__sitemap__/directions',
         ],
       },
+      knowledge: {
+        sources: [
+          '/api/__sitemap__/knowledge',
+        ],
+      },
     },
   },
 

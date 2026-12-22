@@ -1,0 +1,176 @@
+.kb-term-page {
+	padding: 48px 0 100px;
+}
+
+.kb-term-page__inner {
+	max-width: 1120px;
+	margin: 0 auto;
+	padding: 0 24px;
+}
+
+.kb-term {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) 280px;
+	gap: 32px;
+	align-items: start;
+}
+
+.kb-term__label {
+	display: inline-flex;
+	margin-bottom: 14px;
+	padding: 5px 12px;
+	border-radius: $radius-pill;
+	border: 1px solid rgba(0, 217, 129, 0.35);
+	background: rgba(0, 217, 129, 0.08);
+	color: $color-green;
+	font-size: 12px;
+	font-weight: 600;
+}
+
+.kb-term__title {
+	font-family: $titleFont;
+	font-size: 44px;
+	font-weight: 700;
+	line-height: 1.15;
+	color: $color-text;
+	margin-bottom: 16px;
+}
+
+.kb-term__lead {
+	font-size: 18px;
+	line-height: 1.65;
+	color: $color-text-muted;
+	margin-bottom: 24px;
+}
+
+.kb-term__short {
+	margin-bottom: 32px;
+	padding: 20px 22px;
+	border-radius: 20px;
+	border-left: 3px solid $color-green;
+	background: rgba(0, 217, 129, 0.06);
+}
+
+.kb-term__short-title {
+	font-family: $titleFont;
+	font-size: 16px;
+	font-weight: 700;
+	color: $color-green;
+	margin-bottom: 8px;
+}
+
+.kb-term__short p,
+.kb-term__section p {
+	font-size: 16px;
+	line-height: 1.7;
+	color: $color-text-muted;
+}
+
+.kb-term__section {
+	margin-bottom: 28px;
+}
+
+.kb-term__heading {
+	font-family: $titleFont;
+	font-size: 24px;
+	font-weight: 700;
+	color: $color-text;
+	margin-bottom: 12px;
+}
+
+.kb-term__section p + p {
+	margin-top: 12px;
+}
+
+.kb-term__aside {
+	position: sticky;
+	top: 108px;
+}
+
+.kb-related {
+	padding: 20px;
+	border-radius: 20px;
+	border: 1px solid $color-border;
+	background: $color-bg-card;
+}
+
+.kb-related__title {
+	font-family: $titleFont;
+	font-size: 16px;
+	font-weight: 700;
+	color: $color-text;
+	margin-bottom: 14px;
+}
+
+.kb-related__link {
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+	padding: 12px 0;
+	border-top: 1px solid $color-border;
+}
+
+.kb-related__label {
+	color: $color-green;
+	font-size: 12px;
+	font-weight: 600;
+}
+
+.kb-related__name {
+	color: $color-text;
+	font-size: 15px;
+	font-weight: 600;
+}
+
+.kb-related__link:hover .kb-related__name {
+	color: $color-green;
+}
+
+.kb-related__back {
+	display: inline-flex;
+	margin-top: 16px;
+	color: $color-text-muted;
+	font-size: 14px;
+	font-weight: 600;
+}
+
+.kb-related__back:hover {
+	color: $color-green;
+}
+
+.kb-term .kb-faq {
+	margin-top: 12px;
+	margin-bottom: 0;
+}
+
+@media only screen and (max-width: 1300px) {
+	.kb-term-page {
+		padding: 113px 0 80px;
+	}
+
+	.kb-term-page__inner {
+		width: 350px;
+		padding: 0;
+	}
+
+	.kb-term {
+		grid-template-columns: 1fr;
+		gap: 24px;
+	}
+
+	.kb-term__title {
+		font-size: 30px;
+	}
+
+	.kb-term__lead {
+		font-size: 15px;
+	}
+
+	.kb-term__heading {
+		font-size: 20px;
+	}
+
+	.kb-term__aside {
+		position: static;
+	}
+}
