@@ -1368,6 +1368,12 @@ button.howto-grid__cell {
 		font-weight: 500;
 		color: $color-text;
 	}
+
+	a {
+		color: $color-text;
+		text-decoration: underline;
+		text-underline-offset: 3px;
+	}
 }
 
 .seo-block__subtitle {

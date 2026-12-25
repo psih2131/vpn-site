@@ -2,7 +2,7 @@
 
 > Dark Nova VPN — быстрый VPN через Telegram-бот и веб сайт. Подписка-ключ для клиентов Happ и INCY, протоколы VLESS Reality и Hysteria2, пробный период 3 дня, от 130₽/мес, до 5 устройств.
 
-Dark Nova выдаёт ссылку-подписку в Telegram а также у себя на сайте. Её вставляют в Happ или INCY — серверы появляются в списке автоматически. Сайт: продукт, карта регионов, направления (страны, включая Индонезию, Катар, Саудовскую Аравию, Оман, Вьетнам, Кубу, Венесуэлу, Пакистан и Мьянму + YouTube, Discord, Instagram, Smart TV, Steam Deck), база знаний с терминами VPN и блог с инструкциями.
+Dark Nova выдаёт ссылку-подписку в Telegram а также у себя на сайте. Её вставляют в Happ или INCY — серверы появляются в списке автоматически. Сайт: продукт, карта регионов, направления (страны, включая Индонезию, Катар, Саудовскую Аравию, Оман, Вьетнам, Кубу, Венесуэлу, Пакистан, Мьянму, Россию, Беларусь и Индию + YouTube, Discord, Instagram, Smart TV, Steam Deck), города (Москва и Петербург), база знаний с терминами VPN и блог с инструкциями.
 
 Подключение: https://t.me/dark_nova_vpn_bot  
 Поддержка: https://t.me/darkNovaVpn_support  
@@ -35,6 +35,11 @@ Dark Nova выдаёт ссылку-подписку в Telegram а также �
 - [VPN для Венесуэлы](https://darknovavpn.com/directions/venezuela): Каракас, новостные сайты и блокировки VPN
 - [VPN для Пакистана](https://darknovavpn.com/directions/pakistan): Карачи, Лахор, Telegram и Signal
 - [VPN для Мьянмы](https://darknovavpn.com/directions/myanmar): Янгон, Бирма, Facebook и WhatsApp
+- [VPN для России](https://darknovavpn.com/directions/russia): Москва, Петербург, YouTube, WhatsApp и Telegram
+- [VPN для Беларуси](https://darknovavpn.com/directions/belarus): Минск, закрытые сайты и публичный Wi‑Fi
+- [VPN для Индии](https://darknovavpn.com/directions/india): Дели, Мумбаи, Гоа и TikTok
+- [VPN для Москвы](https://darknovavpn.com/cities/moscow): Столица, метро, аэропорты, YouTube и WhatsApp
+- [VPN для Петербурга](https://darknovavpn.com/cities/saint-petersburg): Санкт-Петербург, СПб, Пулково, YouTube и Telegram
 - [VPN для YouTube](https://darknovavpn.com/directions/youtube): Стабильный YouTube и сервер без рекламы
 - [VPN для Discord](https://darknovavpn.com/directions/discord): Голос, чат и стримы без обрывов
 - [VPN для Instagram](https://darknovavpn.com/directions/instagram): Лента, Reels и Direct без сбоев

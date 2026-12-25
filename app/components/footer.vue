@@ -29,13 +29,24 @@
                     <NuxtLink :to="$localePath('/directions/venezuela')" class="footer__link">{{ $t('footer.venezuela') }}</NuxtLink>
                     <NuxtLink :to="$localePath('/directions/pakistan')" class="footer__link">{{ $t('footer.pakistan') }}</NuxtLink>
                     <NuxtLink :to="$localePath('/directions/myanmar')" class="footer__link">{{ $t('footer.myanmar') }}</NuxtLink>
+                    <NuxtLink :to="$localePath('/directions/russia')" class="footer__link">{{ $t('footer.russia') }}</NuxtLink>
+                    <NuxtLink :to="$localePath('/directions/belarus')" class="footer__link">{{ $t('footer.belarus') }}</NuxtLink>
+                    <NuxtLink :to="$localePath('/directions/india')" class="footer__link">{{ $t('footer.india') }}</NuxtLink>
                     <NuxtLink v-if="isRu" :to="$localePath('/blog')" class="footer__link">{{ $t('footer.blog') }}</NuxtLink>
                 </nav>
             </div>
 
             <div class="footer__col">
+                <h4 class="footer__col-title">{{ $t('footer.cities') }}</h4>
+                <nav class="footer__links">
+                    <NuxtLink :to="$localePath('/cities/moscow')" class="footer__link">{{ $t('footer.moscow') }}</NuxtLink>
+                    <NuxtLink :to="$localePath('/cities/saint-petersburg')" class="footer__link">{{ $t('footer.saintPetersburg') }}</NuxtLink>
+                </nav>
+            </div>
+
+            <div class="footer__col">
                 <h4 class="footer__col-title">{{ $t('footer.services') }}</h4>
-                <nav class="footer__links footer__links--compact">
+                <nav class="footer__links">
                     <NuxtLink :to="$localePath('/directions/youtube')" class="footer__link">{{ $t('footer.youtubeVpn') }}</NuxtLink>
                     <NuxtLink :to="$localePath('/directions/discord')" class="footer__link">{{ $t('footer.discord') }}</NuxtLink>
                     <NuxtLink :to="$localePath('/directions/instagram')" class="footer__link">{{ $t('footer.instagram') }}</NuxtLink>

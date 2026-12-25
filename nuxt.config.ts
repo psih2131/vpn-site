@@ -69,6 +69,8 @@ export default defineNuxtConfig({
   routeRules: {
     // '/account': { redirect: '/' },
     // '/account/**': { redirect: '/' },
+    '/directions/moscow': { redirect: { to: '/cities/moscow', statusCode: 301 } },
+    '/directions/saint-petersburg': { redirect: { to: '/cities/saint-petersburg', statusCode: 301 } },
   },
 
   sitemap: {
@@ -86,6 +88,11 @@ export default defineNuxtConfig({
       directions: {
         sources: [
           '/api/__sitemap__/directions',
+        ],
+      },
+      cities: {
+        sources: [
+          '/api/__sitemap__/cities',
         ],
       },
       knowledge: {
